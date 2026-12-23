@@ -1,0 +1,4 @@
+# The engine profile verifies the exact bytes of the archived source files.
+/engine/research/** -text
+/engine/research/dspine_paiton/vendor/** -whitespace
+/engine/research/dspine_paiton/head_parallel.py -whitespace
